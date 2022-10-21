@@ -45,8 +45,7 @@
 <p>Git, GitHub</p>
 <p>HTML, CSS, JS, jQuery, Bootstrap</p>
 <p>Python, Django,  message_framework, tensorflow,  MobileNetV2</p>
-<h1>협업 방법 - Git</h1>
-<p><a href="https://github.com/sparta-B5/django_AI_pemotion"><a href="https://github.com/sparta-B5/django_AI_pemotion">https://github.com/sparta-B5/django_AI_pemotion</a></a></p>
+
 <h1>핵심 기능설명</h1>
 <h2><strong>머신러닝(주세민님, 이현지님)</strong></h2>
 <ul>
