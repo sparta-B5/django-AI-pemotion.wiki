@@ -26,12 +26,12 @@
 ![화면 캡처 2022-10-21 122520](https://user-images.githubusercontent.com/113076031/197104653-1009b5cc-fa89-4393-a8aa-af8494a2a5a8.png)
 
 
-<h2>화면
+<h2>화면구성</h2>
 
 ![화면 캡처 2022-10-21 122649](https://user-images.githubusercontent.com/113076031/197104826-cfe3e50b-50aa-41f8-97a1-52e01df794a3.png)
-구성</h3>
 
-<h1>기능명세서</h3>
+
+<h1>기능명세서</h1>
 
 ![화면 캡처 2022-10-21 122356](https://user-images.githubusercontent.com/113076031/197104462-e982b651-0659-400b-84fb-d7cc8b8397e3.png)
 
